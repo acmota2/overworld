@@ -3,15 +3,19 @@
 apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
-  name: minio-http-route
-  namespace: platform
+  name: garage-http-route
+  namespace: garage
 spec:
   parentRefs:
     - name: internal-gateway
       namespace: networking
   hostnames:
-    - minio-ui.${INTERNAL_ADDRESS}
+    - garage-admin.${INTERNAL_ADDRESS}
   rules:
-    - backendRefs:
-        - name: platform-minio
-          port: 9001
+    - matches:
+        - headers:
+            - name: Host
+              value: garage-admin.${INTERNAL_ADDRESS}
+      backendRefs:
+        - name: garage-garage
+          port: 3902
