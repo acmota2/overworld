@@ -12,11 +12,11 @@ spec:
   target:
     name: garage-creds
     template:
-      type: kubernetes.io/basic-auth
+      type: Opaque
   data:
-    - secretKey: username
+    - secretKey: access-key
       remoteRef:
-        key: "/obj-storage/S3_ACCESS_KEY"
-    - secretKey: password
+        key: "/applications/garage/S3_ACCESS_KEY"
+    - secretKey: secret-key
       remoteRef:
-        key: "/obj-storage/S3_SECRET_ACCESS_KEY"
+        key: "/applications/garage/S3_SECRET_KEY"

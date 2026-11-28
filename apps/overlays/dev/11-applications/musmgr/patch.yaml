@@ -38,12 +38,12 @@ spec:
                 valueFrom:
                   secretKeyRef:
                     name: garage-creds
-                    key: username
+                    key: access-key
               S3_SECRET_ACCESS_KEY:
                 valueFrom:
                   secretKeyRef:
                     name: garage-creds
-                    key: password
+                    key: secret-key
               S3_BUCKET_NAME: "musmgr-obj"
               S3_BUCKET_REGION: "us-east-1"
               S3_SSL: false
