@@ -20,4 +20,5 @@ spec:
         size: 100Mi
       data:
         enabled: true
-        existing-claim: garage-data-pvc
+        storageClass: local-path
+        size: 1Gi
