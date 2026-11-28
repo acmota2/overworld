@@ -47,6 +47,7 @@ spec:
               S3_BUCKET_NAME: "musmgr-obj"
               S3_BUCKET_REGION: "garage"
               S3_SSL: false
+              S3_PUBLIC_ENDPOINT: musmgr-s3.${INTERNAL_ADDRESS}
               POSTGRES_DB: musmgr
               POSTGRES_USER:
                 valueFrom:

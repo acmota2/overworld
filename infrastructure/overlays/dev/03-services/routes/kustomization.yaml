@@ -5,3 +5,4 @@ resources:
   - grafana.yaml
   - garage.yaml
   - musmgr.yaml
+  - musmgr-s3.yaml
