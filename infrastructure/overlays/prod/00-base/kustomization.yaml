@@ -7,6 +7,7 @@ resources:
   - ../../../base/external-secrets/
   - ../../../base/envoy-gateway/
   - ../../../base/metallb/
+  - ../../../base/repositories/
   - ../../../base/sealed-secrets/
   - config-maps.yaml
   - namespaces.yaml

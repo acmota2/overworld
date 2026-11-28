@@ -4,6 +4,7 @@ kind: Kustomization
 resources:
   - ../../../base/external-secrets/
   - ../../../base/envoy-gateway/
+  - ../../../base/repositories/
   - ../../../base/sealed-secrets/
   - rbac/
   - config-maps.yaml
