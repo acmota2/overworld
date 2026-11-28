@@ -6,8 +6,6 @@ metadata:
   namespace: flux-system
 spec:
   targetNamespace: garage
-  upgrade:
-    force: true
   values:
     garage:
       singleNode: true
