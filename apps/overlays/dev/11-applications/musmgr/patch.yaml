@@ -45,7 +45,7 @@ spec:
                     name: garage-creds
                     key: secret-key
               S3_BUCKET_NAME: "musmgr-obj"
-              S3_BUCKET_REGION: "us-east-1"
+              S3_BUCKET_REGION: "garage"
               S3_SSL: false
               POSTGRES_DB: musmgr
               POSTGRES_USER:
