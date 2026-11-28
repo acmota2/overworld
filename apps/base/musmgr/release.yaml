@@ -32,7 +32,7 @@ spec:
               tag: "0.7.1"
             args:
               - "--storage-type"
-              - "MINIO"
+              - "S3"
             probes:
               startup:
                 enabled: true
