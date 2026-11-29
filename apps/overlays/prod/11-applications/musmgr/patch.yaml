@@ -30,7 +30,7 @@ spec:
         containers:
           backend:
             image:
-              tag: "backend-1.0.2"
+              tag: "1.0.2"
             env:
               S3_ENDPOINT: http://garage-garage.garage.svc.cluster.local:3900
               S3_USE_PATH_STYLE: "true"
