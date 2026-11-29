@@ -10,7 +10,7 @@ spec:
   chart:
     spec:
       chart: app-template
-      version: "4.4.0"
+      version: "5.3.0"
       sourceRef:
         kind: HelmRepository
         name: app-template
@@ -29,7 +29,6 @@ spec:
           backend:
             image:
               repository: ghcr.io/acmota2/musmgr/backend
-              tag: "0.7.1"
             args:
               - "--storage-type"
               - "S3"
@@ -48,7 +47,6 @@ spec:
           frontend-admin:
             image:
               repository: ghcr.io/acmota2/musmgr/frontend-admin
-              tag: "0.7.1"
             probes:
               startup:
                 enabled: true
@@ -64,7 +62,6 @@ spec:
           frontend-public:
             image:
               repository: ghcr.io/acmota2/musmgr/frontend-public
-              tag: "0.7.1"
             probes:
               startup:
                 enabled: true
