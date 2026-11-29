@@ -33,7 +33,7 @@ To support stateful applications, there's also the following shared services:
 
 - **PostgreSQL:** CloudNativePG  
 - **In-memory store:** Dragonfly  
-- **Object storage:** Garage (moving away from MinIO)
+- **Object storage:** Garage
 - **DNS automation:** external-dns (Pi-hole integration)  
 - **Secrets:** Infisical + External Secrets Operator, with SOPS / Sealed Secrets for bootstrap credentials  
 - Custom Cloudflared tunnel
@@ -47,7 +47,7 @@ Future work is intentionally incremental and influenced by currently available:
 - Gradually migrate additional services onto the platform as storage and capacity allow.
 - Continue reducing bootstrap friction where possible.
 
-There is no fixed end state, the platform will evolve continuosly.
+There is no fixed end state, the platform will evolve continuously.
 
 ---
 
