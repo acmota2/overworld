@@ -4,7 +4,7 @@ kind: Kustomization
 resources:
   - ghcr-token-external.yaml
   - goose-job.yaml
-  - minio-external-secret.yaml
+  - garage-creds-external.yaml
   - musmgr-external-url.yaml
   - musmgr-psql.sealed.yaml
   - namespace.yaml
