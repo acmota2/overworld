@@ -30,9 +30,9 @@ spec:
         containers:
           backend:
             image:
-              tag: "1.0.1"
+              tag: "backend-1.0.2"
             env:
-              S3_ENDPOINT: garage-garage.garage.svc.cluster.local:3900
+              S3_ENDPOINT: http://garage-garage.garage.svc.cluster.local:3900
               S3_USE_PATH_STYLE: "true"
               S3_ACCESS_KEY_ID:
                 valueFrom:
@@ -46,7 +46,6 @@ spec:
                     key: secret-key
               S3_BUCKET_NAME: "musmgr-obj"
               S3_BUCKET_REGION: "garage"
-              S3_SSL: false
               S3_PUBLIC_ENDPOINT: https://s3.${INTERNAL_ADDRESS}
               POSTGRES_DB: musmgr
               POSTGRES_USER:
