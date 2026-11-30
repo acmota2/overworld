@@ -9,3 +9,13 @@ spec:
   values:
     ingress:
       enabled: false
+  postRenderers:
+    - kustomize:
+        patches:
+          - target:
+              kind: ValidatingWebhookConfiguration
+              name: ".*longhorn.*"
+            patch: |
+              - op: replace
+                path: /webhooks/0/failurePolicy
+                value: Ignore
