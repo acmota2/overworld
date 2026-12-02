@@ -1,0 +1,49 @@
+---
+# yaml-language-server: $schema=https://kubernetes-schemas.pages.dev/helm.toolkit.fluxcd.io/helmrelease_v2.json
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: dashing
+  namespace: flux-system
+spec:
+  interval: 5m0s
+  chart:
+    spec:
+      chart: helm
+      sourceRef:
+        kind: GitRepository
+        name: dashing
+        namespace: flux-system
+  targetNamespace: dashing
+  install:
+    createNamespace: true
+  upgrade:
+    cleanupOnFail: false
+    remediation:
+      retries: 5
+  values:
+    imagePullSecrets:
+      - ghcr-creds
+    image:
+      repository: ghcr.io/acmota2/dashing/dashing
+      tag: main
+      pullPolicy: IfNotPresent
+    config:
+      serverName: "Blaze"
+      links:
+        - name: "YouTube"
+          link: "https://youtube.com"
+          icon: "/assets/fontawesome-youtube.svg"
+      sections:
+        - name: "Management"
+          utils:
+            - name: "Proxmox Blaze"
+              link: "https://pve-apps.home.voldemota.xyz"
+              icon: "/assets/proxmox.svg"
+            - name: "Proxmox Voldemota"
+              link: "https://pve-infra.home.voldemota.xyz"
+              icon: "/assets/proxmox.svg"
+    gateway:
+      class: "envoy"
+      hostnames:
+        - "dashing.${INTERNAL_ADDRESS}"

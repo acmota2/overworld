@@ -1,0 +1,11 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: dashing
+  namespace: flux-system
+spec:
+  interval: 10m
+  url: https://github.com/acmota2/dashing
+  ref:
+    tag: "0.1.0"

@@ -1,0 +1,10 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: dashing
+  namespace: flux-system
+spec:
+  ref:
+    branch: main
+    tag: ""
