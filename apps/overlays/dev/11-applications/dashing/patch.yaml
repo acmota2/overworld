@@ -47,3 +47,6 @@ spec:
       class: "envoy"
       hostnames:
         - "dashing.${INTERNAL_ADDRESS}"
+      parentRefs:
+        - name: internal-gateway
+          namespace: networking
