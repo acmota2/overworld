@@ -8,4 +8,4 @@ spec:
   interval: 10m
   url: https://github.com/acmota2/dashing
   ref:
-    tag: "0.3.1"
+    tag: "chart-0.3.1"
