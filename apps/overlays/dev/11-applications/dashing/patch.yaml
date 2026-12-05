@@ -27,7 +27,7 @@ spec:
     image:
       repository: ghcr.io/acmota2/dashing/dashing
       tag: latest
-      pullPolicy: IfNotPresent
+      pullPolicy: Always
     config:
       serverName: "Blaze"
       links:
