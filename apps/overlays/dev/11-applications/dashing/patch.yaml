@@ -50,3 +50,5 @@ spec:
       parentRefs:
         - name: internal-gateway
           namespace: networking
+    persistence:
+      storageClass: local-path
