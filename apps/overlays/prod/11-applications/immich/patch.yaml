@@ -25,6 +25,17 @@ spec:
               REDIS_PORT: "6379"
 
     server:
+      controllers:
+        main:
+          containers:
+            main:
+              resources:
+                requests:
+                  cpu: 100m
+                  memory: 512Mi
+                limits:
+                  cpu: 1000m
+                  memory: 2Gi
       route:
         main:
           enabled: true
@@ -49,6 +60,17 @@ spec:
           days: 30
 
     machine-learning:
+      controllers:
+        main:
+          containers:
+            main:
+              resources:
+                requests:
+                  cpu: 100m
+                  memory: 1Gi
+                limits:
+                  cpu: 2000m
+                  memory: 4Gi
       persistence:
         cache:
           enabled: true

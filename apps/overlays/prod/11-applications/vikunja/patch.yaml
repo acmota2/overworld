@@ -28,6 +28,13 @@ spec:
               tag: 2.4.0@sha256:1a5dd2d410b5359f689c77bbd1c66742cde1993f82d4adfe9aefa400ff1dd833
               pullPolicy: IfNotPresent
             command: [./vikunja]
+            resources:
+              requests:
+                cpu: 10m
+                memory: 128Mi
+              limits:
+                cpu: 250m
+                memory: 256Mi
             env:
               VIKUNJA_SERVICE_PUBLICURL: https://vikunja.${INTERNAL_ADDRESS}
               VIKUNJA_DEFAULTSETTINGS_TIMEZONE: ${TZ:=Europe/Lisbon}

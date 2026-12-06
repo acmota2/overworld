@@ -15,3 +15,12 @@ spec:
   targetNamespace: envoy-gateway-system
   values:
     replicaCount: 1
+    deployment:
+      envoyGateway:
+        resources:
+          requests:
+            cpu: 100m
+            memory: 256Mi
+          limits:
+            cpu: 500m
+            memory: 1024Mi

@@ -16,10 +16,28 @@ spec:
         size: 10Gi
       ingress:
         enabled: false
-    resources:
-      requests:
-        memory: "1.5Gi"
-        cpu: "250m"
-      limits:
-        memory: "2Gi"
-        cpu: "500m"
+      resources:
+        requests:
+          cpu: "100m"
+          memory: 256Mi
+        limits:
+          cpu: "500m"
+          memory: 1Gi
+    prometheus:
+      prometheusSpec:
+        resources:
+          requests:
+            cpu: "250m"
+            memory: 1Gi
+          limits:
+            cpu: "500m"
+            memory: 2Gi
+    alertmanager:
+      alertmanagerSpec:
+        resources:
+          requests:
+            cpu: 50m
+            memory: 128Mi
+          limits:
+            cpu: 200m
+            memory: 512Mi
