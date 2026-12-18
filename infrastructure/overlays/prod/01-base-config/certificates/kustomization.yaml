@@ -4,4 +4,4 @@ kind: Kustomization
 resources:
   - cert-manager-token.sealed.yaml
   - cluster-issuer.yaml
-  - home-certificate.yaml
+  - overworld-certificate.yaml
