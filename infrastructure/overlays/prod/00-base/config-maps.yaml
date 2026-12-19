@@ -5,12 +5,12 @@ metadata:
   name: base-map
   namespace: flux-system
 data:
-  BLAZE_ADDRESS: "blaze.voldemota.xyz"
+  NETHER_ADDRESS: "nether.voldemota.xyz"
   EXTERNAL_ADDRESS: "voldemota.xyz"
   INTERNAL_ADDRESS: "overworld.voldemota.xyz"
-  # TODO: use when migrating the whole homelab and make it nfs.blaze.voldemota.xyz
+  # TODO: use when migrating the whole homelab and make it nfs.nether.voldemota.xyz
   NFS_SERVER_ADDRESS: "192.168.1.2"
-  # Blaze ingress
+  # Nether ingress
   SERVICES_ADDRESS: "home.voldemota.xyz"
 ---
 apiVersion: v1
@@ -20,7 +20,7 @@ metadata:
   namespace: kube-system
 data:
   internal.server: |
-    blaze.voldemota.xyz:53 {
+    nether.voldemota.xyz:53 {
         errors
         cache 30
         forward . 192.168.1.4

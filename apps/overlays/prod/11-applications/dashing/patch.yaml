@@ -29,7 +29,7 @@ spec:
       tag: 0.3.0
       pullPolicy: Always
     config:
-      serverName: "Blaze"
+      serverName: "Nether"
       links:
         - name: "YouTube"
           link: "https://youtube.com"
@@ -37,7 +37,7 @@ spec:
       sections:
         - name: "Management"
           utils:
-            - name: "Proxmox Blaze"
+            - name: "Proxmox Nether"
               link: "https://pve-apps.home.voldemota.xyz"
               icon: "/assets/proxmox.svg"
             - name: "Proxmox Voldemota"
