@@ -4,7 +4,7 @@ This repository represents the cluster base of my homelab. All services this clu
 
 The project exists both as a personal platform and as a place to explore practical Kubernetes operations.
 
-[`Blaze`](https://github.com/acmota2/blaze) represents the base of all machines of my homelab.
+[`Nether`](https://github.com/acmota2/nether) represents the base of all machines of my homelab.
 
 ---
 
