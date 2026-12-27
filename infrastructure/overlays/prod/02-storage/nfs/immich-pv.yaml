@@ -12,5 +12,5 @@ spec:
     - hard
     - nfsvers=4.2
   nfs:
-    path: /immich
+    path: /tank/immich
     server: ${NFS_SERVER_ADDRESS}

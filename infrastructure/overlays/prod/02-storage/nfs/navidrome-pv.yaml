@@ -12,5 +12,5 @@ spec:
     - hard
     - nfsvers=4.2
   nfs:
-    path: /navidrome
+    path: /tank/navidrome
     server: ${NFS_SERVER_ADDRESS}
