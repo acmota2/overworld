@@ -9,4 +9,4 @@ patchesStrategicMerge:
   - patch.yaml
 
 resources:
-  - pi-hole.sealed.yaml
+  - pi-hole-external-secret.yaml
