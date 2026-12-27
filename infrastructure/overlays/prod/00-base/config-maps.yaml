@@ -9,7 +9,7 @@ data:
   EXTERNAL_ADDRESS: "voldemota.xyz"
   INTERNAL_ADDRESS: "overworld.voldemota.xyz"
   # TODO: use when migrating the whole homelab and make it nfs.nether.voldemota.xyz
-  NFS_SERVER_ADDRESS: "192.168.1.2"
+  NFS_SERVER_ADDRESS: "192.168.1.234"
   # Nether ingress
   SERVICES_ADDRESS: "home.voldemota.xyz"
 ---
