@@ -5,6 +5,7 @@ resources:
   - dashing/
   - forgejo-runner/
   - immich/
+  - jellyfin/
   - musmgr/
   - navidrome/
   - tech-blog/

@@ -4,4 +4,5 @@ kind: Kustomization
 resources:
   - garage-pv.yaml
   - immich-pv.yaml
+  - jellyfin-pv.yaml
   - navidrome-pv.yaml
