@@ -23,15 +23,15 @@ data:
     nether.voldemota.xyz:53 {
         errors
         cache 30
-        forward . 192.168.1.4
+        forward . 192.168.1.230
     }
     home.voldemota.xyz:53 {
         errors
         cache 30
-        forward . 192.168.1.4
+        forward . 192.168.1.230
     }
     overworld.voldemota.xyz:53 {
         errors
         cache 30
-        forward . 192.168.1.4
+        forward . 192.168.1.230
     }
