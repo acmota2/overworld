@@ -48,6 +48,10 @@ spec:
         existingClaim: radarr-nfs-pvc
         globalMounts:
           - path: /movies
+      downloads:
+        existingClaim: radarr-downloads-pvc
+        globalMounts:
+          - path: /downloads
       tmp:
         type: emptyDir
         globalMounts:

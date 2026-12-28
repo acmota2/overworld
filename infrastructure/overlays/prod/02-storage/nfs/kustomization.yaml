@@ -9,3 +9,5 @@ resources:
   - downloads-pv.yaml
   - movies-pv.yaml
   - tv-shows-pv.yaml
+  - radarr-downloads-pv.yaml
+  - sonarr-downloads-pv.yaml

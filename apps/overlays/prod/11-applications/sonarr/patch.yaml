@@ -48,6 +48,10 @@ spec:
         existingClaim: sonarr-nfs-pvc
         globalMounts:
           - path: /tv_shows
+      downloads:
+        existingClaim: sonarr-downloads-pvc
+        globalMounts:
+          - path: /downloads
       tmp:
         type: emptyDir
         globalMounts:

@@ -5,6 +5,7 @@ kind: Kustomization
 resources:
   - ../../../../base/utils/radarr/
   - radarr-nfs-pvc.yaml
+  - radarr-downloads-pvc.yaml
 
 patches:
   - path: patch.yaml
