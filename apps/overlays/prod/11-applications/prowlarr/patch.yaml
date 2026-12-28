@@ -31,23 +31,49 @@ spec:
               limits:
                 cpu: "1"
                 memory: 1Gi
+      flaresolverr:
+        containers:
+          flaresolverr:
+            image:
+              repository: ghcr.io/flaresolverr/flaresolverr
+              tag: v3.5.2
+            env:
+              LOG_LEVEL: info
+            resources:
+              requests:
+                cpu: 250m
+                memory: 512Mi
+              limits:
+                cpu: "2"
+                memory: 2Gi
     persistence:
       config:
         enabled: true
         storageClass: longhorn
         accessMode: ReadWriteOnce
         size: 2Gi
-        globalMounts:
-          - path: /config
+        # granting only prowlarr gets the mount
+        advancedMounts:
+          main:
+            main:
+              - path: /config
       tmp:
         type: emptyDir
         globalMounts:
           - path: /tmp
     service:
       main:
+        controller: main
         ports:
           http:
             port: &port 9696
+      flaresolverr:
+        controller: flaresolverr
+        # ClusterIP only (no route); prowlarr reaches it at
+        # http://prowlarr-flaresolverr.prowlarr.svc.cluster.local:8191
+        ports:
+          http:
+            port: 8191
     route:
       main:
         enabled: true
