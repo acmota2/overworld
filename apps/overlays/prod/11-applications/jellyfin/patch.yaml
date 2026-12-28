@@ -30,9 +30,11 @@ spec:
               requests:
                 cpu: 250m
                 memory: 512Mi
+                gpu.intel.com/i915: "1"
               limits:
                 cpu: "4"
                 memory: 4Gi
+                gpu.intel.com/i915: "1"
     defaultPodOptions:
       # Only nodes with AV1-capable iGPU
       nodeSelector:
@@ -53,11 +55,6 @@ spec:
         globalMounts:
           - path: /media
             readOnly: true
-      dri:
-        type: hostPath
-        hostPath: /dev/dri
-        globalMounts:
-          - path: /dev/dri
       tmp:
         type: emptyDir
         globalMounts:
