@@ -24,6 +24,11 @@ spec:
             image:
               repository: linuxserver/radarr
               tag: version-7.1.2.11103
+            env:
+              # NAS library folders are owned 1000:100; without
+              # PUID/PGID linuxserver abc stays 911 and cannot write
+              PUID: "1000"
+              PGID: "100"
             resources:
               requests:
                 cpu: 100m
