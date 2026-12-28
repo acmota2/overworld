@@ -6,3 +6,6 @@ resources:
   - immich-pv.yaml
   - jellyfin-pv.yaml
   - navidrome-pv.yaml
+  - downloads-pv.yaml
+  - movies-pv.yaml
+  - tv-shows-pv.yaml

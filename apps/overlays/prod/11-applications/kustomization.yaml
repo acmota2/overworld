@@ -8,5 +8,10 @@ resources:
   - jellyfin/
   - musmgr/
   - navidrome/
+  - prowlarr/
+  - qbittorrent/
+  - radarr/
+  - seerr/
+  - sonarr/
   - tech-blog/
   - vikunja/
