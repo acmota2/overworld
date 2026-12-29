@@ -47,10 +47,9 @@ spec:
       media:
         existingClaim: radarr-media-pvc
         globalMounts:
-          - path: /movies
-            subPath: movies
-          - path: /downloads
-            subPath: downloads
+          # Mount the whole export once so /media/movies and
+          # /media/downloads share a superblock and imports can hardlink.
+          - path: /media
       tmp:
         type: emptyDir
         globalMounts:

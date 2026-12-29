@@ -47,10 +47,9 @@ spec:
       media:
         existingClaim: sonarr-media-pvc
         globalMounts:
-          - path: /tv_shows
-            subPath: tv_shows
-          - path: /downloads
-            subPath: downloads
+          # Mount the whole export once so /media/tv_shows and
+          # /media/downloads share a superblock and imports can hardlink.
+          - path: /media
       tmp:
         type: emptyDir
         globalMounts:
