@@ -45,13 +45,12 @@ spec:
         globalMounts:
           - path: /config
       media:
-        existingClaim: radarr-nfs-pvc
+        existingClaim: radarr-media-pvc
         globalMounts:
           - path: /movies
-      downloads:
-        existingClaim: radarr-downloads-pvc
-        globalMounts:
+            subPath: movies
           - path: /downloads
+            subPath: downloads
       tmp:
         type: emptyDir
         globalMounts:

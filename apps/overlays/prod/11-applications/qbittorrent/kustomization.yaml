@@ -4,7 +4,7 @@ kind: Kustomization
 
 resources:
   - ../../../../base/utils/qbittorrent/
-  - qbittorrent-nfs-pvc.yaml
+  - qbittorrent-media-pvc.yaml
 
 patches:
   - path: patch.yaml

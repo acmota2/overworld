@@ -53,7 +53,14 @@ spec:
       media:
         existingClaim: jellyfin-pvc
         globalMounts:
-          - path: /media
+          - path: /media/tv_shows
+            subPath: tv_shows
+            readOnly: true
+          - path: /media/movies
+            subPath: movies
+            readOnly: true
+          - path: /media/movies_pt
+            subPath: movies_pt
             readOnly: true
       tmp:
         type: emptyDir

@@ -6,8 +6,6 @@ resources:
   - immich-pv.yaml
   - jellyfin-pv.yaml
   - navidrome-pv.yaml
-  - downloads-pv.yaml
-  - movies-pv.yaml
-  - tv-shows-pv.yaml
-  - radarr-downloads-pv.yaml
-  - sonarr-downloads-pv.yaml
+  - sonarr-media-pv.yaml
+  - radarr-media-pv.yaml
+  - qbittorrent-media-pv.yaml

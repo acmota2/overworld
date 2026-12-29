@@ -45,13 +45,12 @@ spec:
         globalMounts:
           - path: /config
       media:
-        existingClaim: sonarr-nfs-pvc
+        existingClaim: sonarr-media-pvc
         globalMounts:
           - path: /tv_shows
-      downloads:
-        existingClaim: sonarr-downloads-pvc
-        globalMounts:
+            subPath: tv_shows
           - path: /downloads
+            subPath: downloads
       tmp:
         type: emptyDir
         globalMounts:

@@ -4,8 +4,7 @@ kind: Kustomization
 
 resources:
   - ../../../../base/utils/sonarr/
-  - sonarr-nfs-pvc.yaml
-  - sonarr-downloads-pvc.yaml
+  - sonarr-media-pvc.yaml
 
 patches:
   - path: patch.yaml

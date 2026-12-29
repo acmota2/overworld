@@ -2,15 +2,15 @@
 apiVersion: v1
 kind: PersistentVolume
 metadata:
-  name: downloads-pv
+  name: sonarr-media-pv
 spec:
   capacity:
-    storage: 2Ti
+    storage: 5Ti
   accessModes:
     - ReadWriteOnce
   mountOptions:
     - hard
     - nfsvers=4.2
   nfs:
-    path: /tank/jellyfin/downloads
+    path: /tank/jellyfin
     server: ${NFS_SERVER_ADDRESS}
