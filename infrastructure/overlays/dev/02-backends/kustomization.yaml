@@ -4,4 +4,3 @@ resources:
   - ../../../base/cloudnative-pg/
   - dragonfly/
   - kube-prometheus-stack/
-  - garage/

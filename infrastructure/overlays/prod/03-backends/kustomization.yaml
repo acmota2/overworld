@@ -3,5 +3,4 @@ kind: Kustomization
 resources:
   - ../../../base/cloudnative-pg/
   - dragonfly/
-  - garage/
   - kube-prometheus-stack/

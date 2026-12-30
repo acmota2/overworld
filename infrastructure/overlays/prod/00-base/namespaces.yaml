@@ -42,11 +42,6 @@ metadata:
 apiVersion: v1
 kind: Namespace
 metadata:
-  name: garage
----
-apiVersion: v1
-kind: Namespace
-metadata:
   name: cloudflared
 ---
 apiVersion: v1

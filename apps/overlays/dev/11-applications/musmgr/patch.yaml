@@ -32,22 +32,21 @@ spec:
             image:
               tag: "latest"
             env:
-              S3_ENDPOINT: garage-garage.garage.svc.cluster.local:3900
+              S3_ENDPOINT: http://192.168.1.235:9000
               S3_USE_PATH_STYLE: "true"
               S3_ACCESS_KEY_ID:
                 valueFrom:
                   secretKeyRef:
-                    name: garage-creds
+                    name: obj-storage-creds
                     key: access-key
               S3_SECRET_ACCESS_KEY:
                 valueFrom:
                   secretKeyRef:
-                    name: garage-creds
+                    name: obj-storage-creds
                     key: secret-key
               S3_BUCKET_NAME: "musmgr-obj"
-              S3_BUCKET_REGION: "garage"
-              S3_SSL: false
-              S3_PUBLIC_ENDPOINT: musmgr-s3.${INTERNAL_ADDRESS}:8080
+              S3_BUCKET_REGION: "us-east-1"
+              S3_PUBLIC_ENDPOINT: https://s3.home.voldemota.xyz
               POSTGRES_DB: musmgr
               POSTGRES_USER:
                 valueFrom:

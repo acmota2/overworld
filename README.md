@@ -33,7 +33,7 @@ To support stateful applications, there's also the following shared services:
 
 - **PostgreSQL:** CloudNativePG  
 - **In-memory store:** Dragonfly  
-- **Object storage:** Garage
+- **Object storage:** RustFS (out-of-cluster, on nas-control)
 - **DNS automation:** external-dns (Pi-hole integration)  
 - **Secrets:** Infisical + External Secrets Operator, with SOPS / Sealed Secrets for bootstrap credentials  
 - Custom Cloudflared tunnel

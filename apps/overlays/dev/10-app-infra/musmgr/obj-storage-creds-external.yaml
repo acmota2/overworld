@@ -2,7 +2,7 @@
 apiVersion: external-secrets.io/v1
 kind: ExternalSecret
 metadata:
-  name: garage-creds
+  name: obj-storage-creds
   namespace: musmgr
 spec:
   refreshInterval: 1m0s
@@ -10,13 +10,13 @@ spec:
     name: infisical-cluster-secretstore
     kind: ClusterSecretStore
   target:
-    name: garage-creds
+    name: obj-storage-creds
     template:
       type: Opaque
   data:
     - secretKey: access-key
       remoteRef:
-        key: "/applications/garage/S3_ACCESS_KEY"
+        key: "/obj-storage/ACCESS_KEY"
     - secretKey: secret-key
       remoteRef:
-        key: "/applications/garage/S3_SECRET_KEY"
+        key: "/obj-storage/SECRET_KEY"
