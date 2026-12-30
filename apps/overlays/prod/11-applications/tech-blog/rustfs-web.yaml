@@ -1,0 +1,14 @@
+---
+apiVersion: gateway.envoyproxy.io/v1alpha1
+kind: Backend
+metadata:
+  name: tech-blog-web
+  namespace: garage
+spec:
+  endpoints:
+    - fqdn:
+        hostname: tech-blog-bucket.web.home.voldemota.xyz
+        port: 443
+  tls:
+    sni: tech-blog-bucket.web.home.voldemota.xyz
+    wellKnownCACertificates: System

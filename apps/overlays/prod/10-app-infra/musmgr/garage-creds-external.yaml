@@ -16,7 +16,7 @@ spec:
   data:
     - secretKey: access-key
       remoteRef:
-        key: "/applications/garage/S3_ACCESS_KEY"
+        key: "/obj-storage/ACCESS_KEY"
     - secretKey: secret-key
       remoteRef:
-        key: "/applications/garage/S3_SECRET_KEY"
+        key: "/obj-storage/SECRET_KEY"

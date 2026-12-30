@@ -17,7 +17,8 @@ spec:
     - filters:
         - type: URLRewrite
           urlRewrite:
-            hostname: tech-blog-bucket
+            hostname: tech-blog-bucket.web.home.voldemota.xyz
       backendRefs:
-        - name: garage-garage
-          port: 3902
+        - group: gateway.envoyproxy.io
+          kind: Backend
+          name: tech-blog-web
