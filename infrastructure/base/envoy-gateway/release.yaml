@@ -14,6 +14,10 @@ spec:
     createNamespace: true
   targetNamespace: envoy-gateway-system
   values:
+    config:
+      envoyGateway:
+        extensionApis:
+          enableBackend: true
     replicaCount: 1
     deployment:
       envoyGateway:
